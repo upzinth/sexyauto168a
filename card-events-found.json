@@ -1,0 +1,128 @@
+[
+  {
+    "file": "queryInitWebGameHall.json",
+    "eventType": "GP_ONE_CARD_DRAWN",
+    "tableID": 1005,
+    "gameRound": 12,
+    "fullEvent": {
+      "dealerId": "Chilly/Thailand/1501727",
+      "deliverTime": 1774700881513,
+      "eventType": "GP_ONE_CARD_DRAWN",
+      "tableID": 1005,
+      "gameRound": 12,
+      "gameShoe": 20603,
+      "iTime": 24,
+      "roundStartTime": 1774700846553,
+      "shuffle": 0,
+      "timestamp": 1774700881712
+    }
+  },
+  {
+    "file": "queryInitWebGameHall.json",
+    "eventType": "GP_ONE_CARD_DRAWN",
+    "tableID": 1008,
+    "gameRound": 11,
+    "fullEvent": {
+      "dealerId": "Victoria/Philippines/1501757",
+      "deliverTime": 1774700879465,
+      "eventType": "GP_ONE_CARD_DRAWN",
+      "tableID": 1008,
+      "gameRound": 11,
+      "gameShoe": 18382,
+      "iTime": 24,
+      "roundStartTime": 1774700844582,
+      "shuffle": 0,
+      "timestamp": 1774700881713
+    }
+  },
+  {
+    "file": "queryInitWebGameHall.json",
+    "eventType": "GP_ONE_CARD_DRAWN",
+    "tableID": 1009,
+    "gameRound": 30,
+    "fullEvent": {
+      "dealerId": "Alexa/Philippines/1501631",
+      "deliverTime": 1774700881135,
+      "eventType": "GP_ONE_CARD_DRAWN",
+      "tableID": 1009,
+      "gameRound": 30,
+      "gameShoe": 20203,
+      "iTime": 24,
+      "roundStartTime": 1774700852400,
+      "shuffle": 0,
+      "timestamp": 1774700881713
+    }
+  },
+  {
+    "file": "queryInitWebGameHall.json",
+    "eventType": "GP_ONE_CARD_DRAWN",
+    "tableID": 8,
+    "gameRound": 58,
+    "fullEvent": {
+      "dealerId": "Mafer/Mexico/1501136",
+      "deliverTime": 1774700881166,
+      "eventType": "GP_ONE_CARD_DRAWN",
+      "tableID": 8,
+      "gameRound": 58,
+      "gameShoe": 44682,
+      "iTime": 24,
+      "roundStartTime": 1774700839911,
+      "shuffle": 0,
+      "timestamp": 1774700881717
+    }
+  },
+  {
+    "file": "queryInitWebGameHall.json",
+    "eventType": "GP_ONE_CARD_DRAWN",
+    "tableID": 1011,
+    "gameRound": 35,
+    "fullEvent": {
+      "dealerId": "Irene/Korea/1501607",
+      "deliverTime": 1774700880130,
+      "eventType": "GP_ONE_CARD_DRAWN",
+      "tableID": 1011,
+      "gameRound": 35,
+      "gameShoe": 17888,
+      "iTime": 24,
+      "roundStartTime": 1774700848678,
+      "shuffle": 0,
+      "timestamp": 1774700881719
+    }
+  },
+  {
+    "file": "queryInitWebGameHall.json",
+    "eventType": "GP_ONE_CARD_DRAWN",
+    "tableID": 1013,
+    "gameRound": 34,
+    "fullEvent": {
+      "dealerId": "Hana/Japan/1501736",
+      "deliverTime": 1774700878052,
+      "eventType": "GP_ONE_CARD_DRAWN",
+      "tableID": 1013,
+      "gameRound": 34,
+      "gameShoe": 11527,
+      "iTime": 24,
+      "roundStartTime": 1774700849097,
+      "shuffle": 0,
+      "timestamp": 1774700881719
+    }
+  },
+  {
+    "file": "queryInitWebGameHall.json",
+    "eventType": "GP_ONE_CARD_DRAWN",
+    "tableID": 1016,
+    "gameRound": 43,
+    "fullEvent": {
+      "dealerId": "Nira/Vietnam/1501152",
+      "deliverTime": 1774700879650,
+      "eventType": "GP_ONE_CARD_DRAWN",
+      "tableID": 1016,
+      "gameRound": 43,
+      "gameShoe": 5789,
+      "iTime": 24,
+      "roundStartTime": 1774700845720,
+      "shuffle": 0,
+      "timestamp": 1774700881720
+    }
+  }
+]

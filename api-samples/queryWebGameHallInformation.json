@@ -1,0 +1,785 @@
+{
+  "status": "200",
+  "dataList": [
+    {
+      "tableList": [],
+      "hallInfo": {
+        "hallCode": 6,
+        "maintain": 2,
+        "show": false
+      }
+    },
+    {
+      "tableList": [],
+      "hallInfo": {
+        "hallCode": 4,
+        "maintain": 2,
+        "show": false
+      }
+    },
+    {
+      "tableList": [
+        {
+          "tableID": 1,
+          "tableName": "1",
+          "currentGameShoe": 86471,
+          "currentGameRound": 58,
+          "tableSupportGame": 0,
+          "gameHall": 1,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Ana/Chile/1501614",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700854987
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 2,
+          "tableName": "2",
+          "currentGameShoe": 84800,
+          "currentGameRound": 2,
+          "tableSupportGame": 0,
+          "gameHall": 1,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "GEMMA/Argentina/1501668",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700882596
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 3,
+          "tableName": "3",
+          "currentGameShoe": 85867,
+          "currentGameRound": 4,
+          "tableSupportGame": 0,
+          "gameHall": 1,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Liv/Mexico/1501457",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700858663
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 4,
+          "tableName": "4",
+          "currentGameShoe": 86157,
+          "currentGameRound": 18,
+          "tableSupportGame": 0,
+          "gameHall": 1,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "KATTE/Mexico/1501703",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700864317
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 5,
+          "tableName": "5",
+          "currentGameShoe": 85573,
+          "currentGameRound": 55,
+          "tableSupportGame": 0,
+          "gameHall": 1,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Skyler/Brazil/1501447",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700869580
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 6,
+          "tableName": "6",
+          "currentGameShoe": 57680,
+          "currentGameRound": 7,
+          "tableSupportGame": 0,
+          "gameHall": 1,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Belle/France/1501715",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700878579
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 7,
+          "tableName": "7",
+          "currentGameShoe": 46610,
+          "currentGameRound": 55,
+          "tableSupportGame": 0,
+          "gameHall": 1,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Beth/Colombia/1501676",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700854278
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 8,
+          "tableName": "8",
+          "currentGameShoe": 44682,
+          "currentGameRound": 58,
+          "tableSupportGame": 0,
+          "gameHall": 1,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Mafer/Mexico/1501136",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700839911
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 9,
+          "tableName": "9",
+          "currentGameShoe": 30875,
+          "currentGameRound": 14,
+          "tableSupportGame": 0,
+          "gameHall": 1,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 1,
+          "dealerID": "Isa/Argentina/1501709",
+          "enableTip": false
+        },
+        {
+          "tableID": 10,
+          "tableName": "10",
+          "currentGameShoe": 29176,
+          "currentGameRound": 14,
+          "tableSupportGame": 0,
+          "gameHall": 1,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Luna/Mexico/1501321",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700839405
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 31,
+          "tableName": "31",
+          "currentGameShoe": 49611,
+          "currentGameRound": 129,
+          "tableSupportGame": 1,
+          "gameHall": 1,
+          "gameCode": 3,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Irina/Brazil/1501401",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700882627
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 32,
+          "tableName": "32",
+          "currentGameShoe": 33773,
+          "currentGameRound": 14,
+          "tableSupportGame": 1,
+          "gameHall": 1,
+          "gameCode": 3,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Ash/Spain/1501160",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700868504
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 33,
+          "tableName": "33",
+          "currentGameShoe": 32310,
+          "currentGameRound": 65,
+          "tableSupportGame": 1,
+          "gameHall": 1,
+          "gameCode": 3,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 2,
+          "dealerID": "Keira/Spain/1501697",
+          "enableTip": false
+        },
+        {
+          "tableID": 71,
+          "tableName": "71",
+          "currentGameShoe": 27712,
+          "currentGameRound": 46,
+          "tableSupportGame": 5,
+          "gameHall": 1,
+          "gameCode": 6,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Faith/Puerto Rico/1501675",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 30000,
+            "roundStartTime": 1774700880369
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 72,
+          "tableName": "72",
+          "currentGameShoe": 15096,
+          "currentGameRound": 67,
+          "tableSupportGame": 5,
+          "gameHall": 1,
+          "gameCode": 6,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "AutoRou/1501000",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 25000,
+            "roundStartTime": 1774700844816
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 131,
+          "tableName": "131",
+          "currentGameShoe": 40465,
+          "currentGameRound": 92,
+          "tableSupportGame": 12,
+          "gameHall": 1,
+          "gameCode": 13,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Sharlot/Venezuela/1501431",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 19000,
+            "roundStartTime": 1774700873457
+          },
+          "currentBet": {
+            "totalCurrentBet": 743.4445605558,
+            "totalBetPlayer": 161
+          }
+        },
+        {
+          "tableID": 132,
+          "tableName": "132",
+          "currentGameShoe": 6527,
+          "currentGameRound": 95,
+          "tableSupportGame": 12,
+          "gameHall": 1,
+          "gameCode": 13,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 2,
+          "dealerID": "Isabela/Spain/1501666",
+          "enableTip": false
+        },
+        {
+          "tableID": 151,
+          "tableName": "151",
+          "currentGameShoe": 15137,
+          "currentGameRound": 36,
+          "tableSupportGame": 14,
+          "gameHall": 1,
+          "gameCode": 15,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Nain/Mexico/1501537",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 19000,
+            "roundStartTime": 1774700851620
+          },
+          "currentBet": {
+            "totalCurrentBet": 1563.5346824726,
+            "totalBetPlayer": 137
+          }
+        }
+      ],
+      "hallInfo": {
+        "hallCode": 1,
+        "maintain": 0,
+        "show": true
+      }
+    },
+    {
+      "tableList": [
+        {
+          "tableID": 1001,
+          "tableName": "C01",
+          "currentGameShoe": 22166,
+          "currentGameRound": 13,
+          "tableSupportGame": 0,
+          "gameHall": 7,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Cafe/Vietnam/1501636",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700880644
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 1002,
+          "tableName": "C02",
+          "currentGameShoe": 23090,
+          "currentGameRound": 8,
+          "tableSupportGame": 0,
+          "gameHall": 7,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Aoi/Thailand/1501009",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700867545
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 1003,
+          "tableName": "C03",
+          "currentGameShoe": 21203,
+          "currentGameRound": 46,
+          "tableSupportGame": 0,
+          "gameHall": 7,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Jajra/Thailand/1501685",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700838760
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 1004,
+          "tableName": "C04",
+          "currentGameShoe": 19223,
+          "currentGameRound": 27,
+          "tableSupportGame": 0,
+          "gameHall": 7,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Jamsai/Thailand/1501013",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700877853
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 1005,
+          "tableName": "C05",
+          "currentGameShoe": 20603,
+          "currentGameRound": 12,
+          "tableSupportGame": 0,
+          "gameHall": 7,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Chilly/Thailand/1501727",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700846562
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 1006,
+          "tableName": "C06",
+          "currentGameShoe": 18354,
+          "currentGameRound": 26,
+          "tableSupportGame": 0,
+          "gameHall": 7,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Elina/Vietnam/1501713",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700871604
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 1007,
+          "tableName": "C07",
+          "currentGameShoe": 19955,
+          "currentGameRound": 7,
+          "tableSupportGame": 0,
+          "gameHall": 7,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Coco/Philippines/1501567",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700872100
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 1008,
+          "tableName": "C08",
+          "currentGameShoe": 18382,
+          "currentGameRound": 11,
+          "tableSupportGame": 0,
+          "gameHall": 7,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Victoria/Philippines/1501757",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700844582
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 1009,
+          "tableName": "C09",
+          "currentGameShoe": 20203,
+          "currentGameRound": 30,
+          "tableSupportGame": 0,
+          "gameHall": 7,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Alexa/Philippines/1501631",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700852189
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 1010,
+          "tableName": "C10",
+          "currentGameShoe": 21884,
+          "currentGameRound": 19,
+          "tableSupportGame": 0,
+          "gameHall": 7,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Natasha/Philippines/1501625",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700864679
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 1011,
+          "tableName": "C11",
+          "currentGameShoe": 17888,
+          "currentGameRound": 35,
+          "tableSupportGame": 0,
+          "gameHall": 7,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Irene/Korea/1501607",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700848663
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 1012,
+          "tableName": "C12",
+          "currentGameShoe": 16099,
+          "currentGameRound": 32,
+          "tableSupportGame": 0,
+          "gameHall": 7,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Anna/Korea/1501628",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700864921
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 1013,
+          "tableName": "C13",
+          "currentGameShoe": 11527,
+          "currentGameRound": 34,
+          "tableSupportGame": 0,
+          "gameHall": 7,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Hana/Japan/1501736",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700848945
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 1014,
+          "tableName": "C14",
+          "currentGameShoe": 7746,
+          "currentGameRound": 31,
+          "tableSupportGame": 0,
+          "gameHall": 7,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "K/Korea/1501747",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700870922
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 1015,
+          "tableName": "C15",
+          "currentGameShoe": 10228,
+          "currentGameRound": 42,
+          "tableSupportGame": 0,
+          "gameHall": 7,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Fanta/Vietnam/1501553",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700854230
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 1016,
+          "tableName": "C16",
+          "currentGameShoe": 5789,
+          "currentGameRound": 43,
+          "tableSupportGame": 0,
+          "gameHall": 7,
+          "gameCode": 0,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Nira/Vietnam/1501152",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 24000,
+            "roundStartTime": 1774700845720
+          },
+          "currentBet": {}
+        },
+        {
+          "tableID": 1131,
+          "tableName": "C131",
+          "currentGameShoe": 3104,
+          "currentGameRound": 21,
+          "tableSupportGame": 12,
+          "gameHall": 7,
+          "gameCode": 13,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 2,
+          "dealerID": "AutoRun/1501000",
+          "enableTip": false
+        },
+        {
+          "tableID": 1132,
+          "tableName": "C132",
+          "currentGameShoe": 5037,
+          "currentGameRound": 1,
+          "tableSupportGame": 12,
+          "gameHall": 7,
+          "gameCode": 13,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "kokomi/Vietnam/1501734",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 19000,
+            "roundStartTime": 1774700856354
+          },
+          "currentBet": {
+            "totalCurrentBet": 3842.4644770353,
+            "totalBetPlayer": 395
+          }
+        },
+        {
+          "tableID": 1151,
+          "tableName": "C151",
+          "currentGameShoe": 6060,
+          "currentGameRound": 66,
+          "tableSupportGame": 14,
+          "gameHall": 7,
+          "gameCode": 15,
+          "themeCode": 0,
+          "dealerDomainVal": 1,
+          "shuffle": 0,
+          "maintenance": 0,
+          "dealerID": "Molly/Vietnam/1501737",
+          "enableTip": false,
+          "countdown": {
+            "betTime": 19000,
+            "roundStartTime": 1774700853189
+          },
+          "currentBet": {
+            "totalCurrentBet": 4120.0413920783,
+            "totalBetPlayer": 317
+          }
+        }
+      ],
+      "hallInfo": {
+        "hallCode": 7,
+        "maintain": 0,
+        "show": true
+      }
+    },
+    {
+      "tableList": [],
+      "hallInfo": {
+        "hallCode": 2,
+        "maintain": 2,
+        "show": false
+      }
+    }
+  ],
+  "supportHallTypes": [
+    1,
+    7
+  ],
+  "timestamp": "1774700884757",
+  "nsURL": "https://north-dealers.theiehicppgcs.com"
+}

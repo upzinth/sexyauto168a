@@ -1,0 +1,14 @@
+{
+  "name": "baccarat-data-vault",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Baccarat operations dashboard with MySQL, login, multi-table support, and advanced reporting",
+  "scripts": {
+    "start": "node server-mysql.js",
+    "collect:sfcdf": "node sfcdf-collector.js",
+    "collect:realtime": "node sfcdf-realtime.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.14.1"
+  }
+}

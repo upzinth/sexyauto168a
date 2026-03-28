@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baccarat Control Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+
+<body>
+  <section id="loginView" class="login-shell hidden">
+    <div class="login-card">
+      <p class="eyebrow">Baccarat Control Center</p>
+      <h1>เข้าสู่ระบบ</h1>
+      <p>ระบบจัดการหลายโต๊ะ หลายผู้ใช้ พร้อมรายงานและสถิติแบบศูนย์ควบคุม</p>
+      <form id="loginForm" class="login-form">
+        <label>
+          <span>Username</span>
+          <input type="text" name="username" value="admin" required />
+        </label>
+        <label>
+          <span>Password</span>
+          <input type="password" name="password" value="admin123" required />
+        </label>
+        <button type="submit" class="primary-btn">Login</button>
+      </form>
+      <div class="inline-text">ค่าเริ่มต้นครั้งแรก: `admin / admin123`</div>
+      <div id="loginError" class="error-banner hidden"></div>
+    </div>
+  </section>
+
+  <div id="appView" class="app-shell hidden">
+    <header class="hero-panel">
+      <div class="hero-copy">
+        <p class="eyebrow">Baccarat Control Center</p>
+        <h1 id="heroTitle" class="hero-title">ศูนย์ควบคุมบาคาร่า</h1>
+        <p class="panel-subtitle">จัดการผู้ใช้ โต๊ะ ผลรอบ และดูสถิติระดับปฏิบัติการจากหน้าจอเดียว</p>
+        <div class="hero-badges">
+          <span>MySQL</span>
+          <span>Multi-Table</span>
+          <span>Multi-User</span>
+          <span>Advanced Reports</span>
+        </div>
+        <div id="dataModeBadge" class="status-chip">Connecting...</div>
+        <div id="flashMessage" class="success-banner hidden"></div>
+      </div>
+      <div class="dashboard-usercard">
+        <div class="user-badge">
+          <span class="muted">ผู้ใช้งาน</span>
+          <strong id="currentUserName">-</strong>
+          <span id="currentUserRole" class="tag admin">-</span>
+        </div>
+        <div class="quick-actions">
+          <button id="refreshBtn" class="secondary-btn" type="button">Refresh</button>
+          <button id="openTableModalBtn" class="secondary-btn" type="button">เพิ่มโต๊ะ</button>
+          <button id="exportBtn" class="secondary-btn" type="button">Export</button>
+          <button id="logoutBtn" class="danger-btn" type="button">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-grid">
+      <section class="panel span-12">
+        <div class="panel-heading">
+          <div>
+            <p class="section-kicker">Overview</p>
+            <h2>Operational Snapshot</h2>
+          </div>
+          <div class="inline-pill">Focus: <strong id="tableFocus">ทุกโต๊ะ</strong></div>
+        </div>
+        <div id="statGrid" class="stat-grid"></div>
+      </section>
+
+      <section class="panel span-7">
+        <div class="panel-heading">
+          <div>
+            <p class="section-kicker">Tables</p>
+            <h2>สถานะโต๊ะบาคาร่า</h2>
+          </div>
+          <div id="reportPills" class="report-grid"></div>
+        </div>
+        <div id="tableGrid" class="table-card-grid"></div>
+      </section>
+
+      <section class="panel span-5">
+        <div class="panel-heading">
+          <div>
+            <p class="section-kicker">Record</p>
+            <h2>บันทึกรอบใหม่</h2>
+          </div>
+        </div>
+        <form id="recordForm" class="stacked-form">
+          <div class="form-grid" style="grid-template-columns: repeat(2, minmax(0, 1fr));">
+            <label>
+              <span>โต๊ะ</span>
+              <select id="recordTableId" name="tableId"></select>
+            </label>
+            <label>
+              <span>รอบที่</span>
+              <input type="number" name="roundNumber" min="1" placeholder="เช่น 302" />
+            </label>
+            <label>
+              <span>เวลา</span>
+              <input id="roundAt" type="datetime-local" name="roundAt" />
+            </label>
+            <label>
+              <span>ผลลัพธ์</span>
+              <select name="winner" required>
+                <option value="PLAYER">PLAYER</option>
+                <option value="BANKER">BANKER</option>
+                <option value="TIE">TIE</option>
+              </select>
+            </label>
+            <label>
+              <span>แต้ม Player</span>
+              <input type="number" name="playerScore" min="0" max="9" />
+            </label>
+            <label>
+              <span>แต้ม Banker</span>
+              <input type="number" name="bankerScore" min="0" max="9" />
+            </label>
+          </div>
+          <div class="inline-group">
+            <label class="status-chip"><input type="checkbox" name="playerPair" /> Player Pair</label>
+            <label class="status-chip"><input type="checkbox" name="bankerPair" /> Banker Pair</label>
+            <label class="status-chip"><input type="checkbox" name="natural" /> Natural</label>
+          </div>
+          <label>
+            <span>หมายเหตุ</span>
+            <textarea name="note" rows="3"></textarea>
+          </label>
+          <div class="inline-group">
+            <button class="primary-btn" type="submit">บันทึกข้อมูล</button>
+            <button id="seedBtn" class="secondary-btn" type="button">เติมข้อมูลตัวอย่าง</button>
+            <button id="clearBtn" class="danger-btn" type="button">ล้างข้อมูล</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel span-4">
+        <div class="panel-heading">
+          <div>
+            <p class="section-kicker">Filters</p>
+            <h2>กรองข้อมูล</h2>
+          </div>
+        </div>
+        <div class="toolbar">
+          <label>
+            <span>โต๊ะ</span>
+            <select id="tableFilter"></select>
+          </label>
+          <label>
+            <span>ผลลัพธ์</span>
+            <select id="winnerFilter">
+              <option value="ALL">ทั้งหมด</option>
+              <option value="PLAYER">PLAYER</option>
+              <option value="BANKER">BANKER</option>
+              <option value="TIE">TIE</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <section class="panel span-8">
+        <div class="panel-heading">
+          <div>
+            <p class="section-kicker">Report</p>
+            <h2>ปริมาณบันทึกรายชั่วโมง</h2>
+          </div>
+        </div>
+        <div id="hourlyChart" class="chart-bars"></div>
+      </section>
+
+      <section class="panel span-6">
+        <div class="panel-heading">
+          <div>
+            <p class="section-kicker">Road</p>
+            <h2>Bead Plate</h2>
+          </div>
+        </div>
+        <div id="beadRoad" class="road-grid"></div>
+      </section>
+
+      <section class="panel span-6">
+        <div class="panel-heading">
+          <div>
+            <p class="section-kicker">Road</p>
+            <h2>Big Road</h2>
+          </div>
+        </div>
+        <div id="bigRoad" class="road-grid"></div>
+      </section>
+
+      <section class="panel span-12">
+        <div class="panel-heading">
+          <div>
+            <p class="section-kicker">Table Report</p>
+            <h2>สรุปผลตามโต๊ะ</h2>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>โต๊ะ</th>
+                <th>ดีลเลอร์</th>
+                <th>เดิมพัน</th>
+                <th>Total</th>
+                <th>PLAYER</th>
+                <th>BANKER</th>
+                <th>TIE</th>
+                <th>Pair%</th>
+                <th>Natural%</th>
+                <th>ล่าสุด</th>
+              </tr>
+            </thead>
+            <tbody id="tableSummaryBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel span-12">
+        <div class="panel-heading history-header">
+          <div>
+            <p class="section-kicker">History</p>
+            <h2>ประวัติรอบบาคาร่า</h2>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>เวลา</th>
+                <th>โต๊ะ</th>
+                <th>รอบ</th>
+                <th>ผล</th>
+                <th>แต้ม</th>
+                <th>Pair</th>
+                <th>Natural</th>
+                <th>หมายเหตุ</th>
+                <th>ผู้บันทึก</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="historyBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="userAdminPanel" class="panel span-12 hidden">
+        <div class="split-grid">
+          <div>
+            <div class="panel-heading">
+              <div>
+                <p class="section-kicker">Admin</p>
+                <h2>เพิ่มผู้ใช้ใหม่</h2>
+              </div>
+            </div>
+            <form id="userForm" class="modal-form">
+              <label>
+                <span>Username</span>
+                <input type="text" name="username" required />
+              </label>
+              <label>
+                <span>Display Name</span>
+                <input type="text" name="displayName" required />
+              </label>
+              <label>
+                <span>Password</span>
+                <input type="password" name="password" required />
+              </label>
+              <label>
+                <span>Role</span>
+                <select name="role">
+                  <option value="operator">operator</option>
+                  <option value="admin">admin</option>
+                </select>
+              </label>
+              <button class="primary-btn" type="submit">เพิ่มผู้ใช้</button>
+            </form>
+          </div>
+          <div>
+            <div class="panel-heading">
+              <div>
+                <p class="section-kicker">Admin</p>
+                <h2>ผู้ใช้ในระบบ</h2>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Username</th>
+                    <th>Name</th>
+                    <th>Role</th>
+                    <th>Status</th>
+                    <th>Created</th>
+                  </tr>
+                </thead>
+                <tbody id="userBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="tableModal" class="modal hidden">
+    <div class="modal-card">
+      <div class="panel-heading">
+        <div>
+          <p class="section-kicker">Table Setup</p>
+          <h3>สร้างโต๊ะบาคาร่า</h3>
+        </div>
+        <button id="closeTableModalBtn" class="ghost-btn" type="button">ปิด</button>
+      </div>
+      <form id="tableForm" class="modal-form">
+        <label>
+          <span>ชื่อโต๊ะ</span>
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          <span>รหัสโต๊ะ</span>
+          <input type="text" name="code" required />
+        </label>
+        <label>
+          <span>สถานะ</span>
+          <select name="status">
+            <option value="ACTIVE">ACTIVE</option>
+            <option value="PAUSED">PAUSED</option>
+            <option value="MAINTENANCE">MAINTENANCE</option>
+          </select>
+        </label>
+        <label>
+          <span>Assigned Operator ID</span>
+          <input type="number" name="assignedOperatorId" min="1" placeholder="ไม่บังคับ" />
+        </label>
+        <button class="primary-btn" type="submit">บันทึกโต๊ะ</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+
+</html>

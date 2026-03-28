@@ -1,0 +1,5894 @@
+{
+  "status": "200",
+  "gameGroupInfo": {
+    "groupID": 2,
+    "gameGroups": [
+      {
+        "gameGroupName": "เกมท้องถิ่น",
+        "gameGroupID": 3,
+        "maintainStatus": 2,
+        "newGame": 0,
+        "icon": "https://e99084eacd1a.tcuuxrn.com/images/activity/gameGroup/icon/group03.png"
+      },
+      {
+        "gameGroupName": "บาคาร่า",
+        "gameGroupID": 2,
+        "maintainStatus": 0,
+        "newGame": 0,
+        "icon": "https://e99084eacd1a.tcuuxrn.com/images/activity/gameGroup/icon/group02.png"
+      },
+      {
+        "gameGroupName": "ลุกเต๋า",
+        "gameGroupID": 4,
+        "maintainStatus": 0,
+        "newGame": 0,
+        "icon": "https://e99084eacd1a.tcuuxrn.com/images/activity/gameGroup/icon/group04.png"
+      },
+      {
+        "gameGroupName": "ป๊อกเด้ง",
+        "gameGroupID": 9,
+        "maintainStatus": 2,
+        "newGame": 0,
+        "icon": "https://e99084eacd1a.tcuuxrn.com/images/activity/gameGroup/icon/group09.png"
+      },
+      {
+        "gameGroupName": "จานสี\\nเวียดนาม",
+        "gameGroupID": 5,
+        "maintainStatus": 0,
+        "newGame": 0,
+        "icon": "https://e99084eacd1a.tcuuxrn.com/images/activity/gameGroup/icon/group05.png"
+      },
+      {
+        "gameGroupName": "เสือ มังกร",
+        "gameGroupID": 6,
+        "maintainStatus": 0,
+        "newGame": 0,
+        "icon": "https://e99084eacd1a.tcuuxrn.com/images/activity/gameGroup/icon/group06.png"
+      },
+      {
+        "gameGroupName": "รูเล็ต",
+        "gameGroupID": 7,
+        "maintainStatus": 0,
+        "newGame": 0,
+        "icon": "https://e99084eacd1a.tcuuxrn.com/images/activity/gameGroup/icon/group07.png"
+      },
+      {
+        "gameGroupName": "เกมส์อินเดีย",
+        "gameGroupID": 8,
+        "maintainStatus": 2,
+        "newGame": 0,
+        "icon": "https://e99084eacd1a.tcuuxrn.com/images/activity/gameGroup/icon/group08.png"
+      }
+    ]
+  },
+  "dealerImageUrl": "/images/player/dealers/png/",
+  "goodRoadCount": 0,
+  "topGoodRoadInfo": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "tableItems": [
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 7,
+        "gameCode": 0,
+        "tableID": 1002,
+        "tableName": "C02",
+        "gameShoe": 23090,
+        "gameRound": 8,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Aoi/Thailand/1501009",
+        "dealerImage": "1501009-3.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Aoi/Thailand/1501009",
+        "deliverTime": 1774700867545,
+        "eventType": "GP_NEW_GAME_START",
+        "tableID": 1002,
+        "gameRound": 8,
+        "gameShoe": 23090,
+        "iTime": 24,
+        "roundStartTime": 1774700867545,
+        "shuffle": 0,
+        "timestamp": 1774700881711
+      },
+      "roadInfo": {
+        "repaintTime": 1774700518120,
+        "tableID": 1002,
+        "gameShoe": 23090,
+        "gameRound": 7,
+        "winCounts": [
+          5,
+          2,
+          0
+        ],
+        "goodRoadType": 0,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [],
+        "currGoodRoadJson": [],
+        "bigRoads": [
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700862730
+          },
+          {
+            "showX": 1,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700819206
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700776961
+          },
+          {
+            "showX": 0,
+            "showY": 3,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700734223
+          },
+          {
+            "showX": 0,
+            "showY": 2,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774700692524
+          },
+          {
+            "showX": 0,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700650409
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700607273
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 1830,
+        "currentBet": 10880.0479718754
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 7,
+        "gameCode": 0,
+        "tableID": 1003,
+        "tableName": "C03",
+        "gameShoe": 21203,
+        "gameRound": 46,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Jajra/Thailand/1501685",
+        "dealerImage": "1501685-3.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Jajra/Thailand/1501685",
+        "deliverTime": 1774700877074,
+        "eventType": "GP_WINNER",
+        "tableID": 1003,
+        "gameRound": 46,
+        "gameShoe": 21203,
+        "iTime": 24,
+        "roundStartTime": 1774700838752,
+        "shuffle": 0,
+        "timestamp": 1774700881711
+      },
+      "roadInfo": {
+        "repaintTime": 1774698894912,
+        "tableID": 1003,
+        "gameShoe": 21203,
+        "gameRound": 46,
+        "winCounts": [
+          23,
+          18,
+          5
+        ],
+        "goodRoadType": 11,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [
+          "19_0",
+          "18_0",
+          "18_1",
+          "18_2",
+          "17_0",
+          "16_0",
+          "15_0"
+        ],
+        "currGoodRoadJson": [
+          "20_0",
+          "19_0",
+          "18_0",
+          "18_1",
+          "18_2",
+          "17_0",
+          "16_0",
+          "15_0"
+        ],
+        "bigRoads": [
+          {
+            "showX": 20,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700877120
+          },
+          {
+            "showX": 19,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700831520
+          },
+          {
+            "showX": 18,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700784362
+          },
+          {
+            "showX": 18,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700738376
+          },
+          {
+            "showX": 18,
+            "showY": 0,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700694754
+          },
+          {
+            "showX": 17,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700655206
+          },
+          {
+            "showX": 16,
+            "showY": 0,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700609764
+          },
+          {
+            "showX": 15,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700569537
+          },
+          {
+            "showX": 14,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700527756
+          },
+          {
+            "showX": 14,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700486508
+          },
+          {
+            "showX": 14,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700442818
+          },
+          {
+            "showX": 13,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700402420
+          },
+          {
+            "showX": 13,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700338159
+          },
+          {
+            "showX": 12,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700294335
+          },
+          {
+            "showX": 11,
+            "showY": 0,
+            "count": 0,
+            "road": 11,
+            "stampTime": 1774700249782
+          },
+          {
+            "showX": 10,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700211753
+          },
+          {
+            "showX": 10,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700171537
+          },
+          {
+            "showX": 10,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700131367
+          },
+          {
+            "showX": 9,
+            "showY": 1,
+            "count": 0,
+            "road": 10,
+            "stampTime": 1774700088905
+          },
+          {
+            "showX": 9,
+            "showY": 0,
+            "count": 0,
+            "road": 10,
+            "stampTime": 1774700044857
+          },
+          {
+            "showX": 8,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700001723
+          },
+          {
+            "showX": 7,
+            "showY": 1,
+            "count": 2,
+            "road": 12,
+            "stampTime": 1774699959316
+          },
+          {
+            "showX": 7,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699831988
+          },
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699794169
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699753175
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699712870
+          },
+          {
+            "showX": 3,
+            "showY": 3,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774699671975
+          },
+          {
+            "showX": 3,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699592063
+          },
+          {
+            "showX": 3,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699554087
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 2,
+            "road": 12,
+            "stampTime": 1774699515157
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699393790
+          },
+          {
+            "showX": 1,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699350976
+          },
+          {
+            "showX": 1,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699313137
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699273480
+          },
+          {
+            "showX": 1,
+            "showY": 5,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699229573
+          },
+          {
+            "showX": 0,
+            "showY": 5,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699187276
+          },
+          {
+            "showX": 0,
+            "showY": 4,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699149153
+          },
+          {
+            "showX": 0,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699105669
+          },
+          {
+            "showX": 0,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699065151
+          },
+          {
+            "showX": 0,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699024416
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698986651
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 3314,
+        "currentBet": 41921.2779060543
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 7,
+        "gameCode": 0,
+        "tableID": 1004,
+        "tableName": "C04",
+        "gameShoe": 19223,
+        "gameRound": 27,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Jamsai/Thailand/1501013",
+        "dealerImage": "1501013-3.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Jamsai/Thailand/1501013",
+        "deliverTime": 1774700877853,
+        "eventType": "GP_NEW_GAME_START",
+        "tableID": 1004,
+        "gameRound": 27,
+        "gameShoe": 19223,
+        "iTime": 24,
+        "roundStartTime": 1774700877853,
+        "shuffle": 0,
+        "timestamp": 1774700881712
+      },
+      "roadInfo": {
+        "repaintTime": 1774699761312,
+        "tableID": 1004,
+        "gameShoe": 19223,
+        "gameRound": 26,
+        "winCounts": [
+          15,
+          8,
+          3
+        ],
+        "goodRoadType": 8,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [
+          "11_0",
+          "11_1",
+          "10_0",
+          "10_1",
+          "10_2",
+          "10_3",
+          "9_0",
+          "9_1"
+        ],
+        "currGoodRoadJson": [
+          "12_0",
+          "11_0",
+          "11_1",
+          "10_0",
+          "10_1",
+          "10_2",
+          "10_3",
+          "9_0",
+          "9_1",
+          "8_0",
+          "8_1",
+          "8_2"
+        ],
+        "bigRoads": [
+          {
+            "showX": 12,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700872156
+          },
+          {
+            "showX": 11,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700828538
+          },
+          {
+            "showX": 11,
+            "showY": 0,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774700787780
+          },
+          {
+            "showX": 10,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700706815
+          },
+          {
+            "showX": 10,
+            "showY": 2,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700668224
+          },
+          {
+            "showX": 10,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700582338
+          },
+          {
+            "showX": 10,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700541378
+          },
+          {
+            "showX": 9,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700502301
+          },
+          {
+            "showX": 9,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700460967
+          },
+          {
+            "showX": 8,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700420470
+          },
+          {
+            "showX": 8,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700380422
+          },
+          {
+            "showX": 8,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700337027
+          },
+          {
+            "showX": 7,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700296324
+          },
+          {
+            "showX": 6,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700253151
+          },
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700212890
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700171693
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700130808
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700088997
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700047487
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 10,
+            "stampTime": 1774700005463
+          },
+          {
+            "showX": 0,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699966747
+          },
+          {
+            "showX": 0,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699927064
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774699886974
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 2277,
+        "currentBet": 0
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 7,
+        "gameCode": 0,
+        "tableID": 1005,
+        "tableName": "C05",
+        "gameShoe": 20603,
+        "gameRound": 12,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Chilly/Thailand/1501727",
+        "dealerImage": "1501727-3.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Chilly/Thailand/1501727",
+        "deliverTime": 1774700881513,
+        "eventType": "GP_ONE_CARD_DRAWN",
+        "tableID": 1005,
+        "gameRound": 12,
+        "gameShoe": 20603,
+        "iTime": 24,
+        "roundStartTime": 1774700846553,
+        "shuffle": 0,
+        "timestamp": 1774700881712
+      },
+      "roadInfo": {
+        "repaintTime": 1774700238912,
+        "tableID": 1005,
+        "gameShoe": 20603,
+        "gameRound": 11,
+        "winCounts": [
+          6,
+          4,
+          1
+        ],
+        "goodRoadType": 5,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [
+          "4_0",
+          "4_1",
+          "3_0",
+          "3_1",
+          "2_0",
+          "2_1",
+          "1_0",
+          "1_1"
+        ],
+        "currGoodRoadJson": [
+          "4_0",
+          "4_1",
+          "4_2",
+          "3_0",
+          "3_1",
+          "2_0",
+          "2_1"
+        ],
+        "bigRoads": [
+          {
+            "showX": 4,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700838230
+          },
+          {
+            "showX": 4,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700789491
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700743717
+          },
+          {
+            "showX": 3,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700653603
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700607939
+          },
+          {
+            "showX": 2,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700564849
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700519761
+          },
+          {
+            "showX": 1,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700477017
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700425997
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700355877
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 1140,
+        "currentBet": 24428.9857741009
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 7,
+        "gameCode": 0,
+        "tableID": 1007,
+        "tableName": "C07",
+        "gameShoe": 19955,
+        "gameRound": 7,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Coco/Philippines/1501567",
+        "dealerImage": "1501567-3.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Coco/Philippines/1501567",
+        "deliverTime": 1774700872100,
+        "eventType": "GP_NEW_GAME_START",
+        "tableID": 1007,
+        "gameRound": 7,
+        "gameShoe": 19955,
+        "iTime": 24,
+        "roundStartTime": 1774700872100,
+        "shuffle": 0,
+        "timestamp": 1774700881713
+      },
+      "roadInfo": {
+        "repaintTime": 1774700564512,
+        "tableID": 1007,
+        "gameShoe": 19955,
+        "gameRound": 6,
+        "winCounts": [
+          3,
+          1,
+          2
+        ],
+        "goodRoadType": 0,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [],
+        "currGoodRoadJson": [],
+        "bigRoads": [
+          {
+            "showX": 1,
+            "showY": 2,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700865959
+          },
+          {
+            "showX": 1,
+            "showY": 1,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700786685
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700699150
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700659620
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 626,
+        "currentBet": 791.3168054176
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 7,
+        "gameCode": 0,
+        "tableID": 1008,
+        "tableName": "C08",
+        "gameShoe": 18382,
+        "gameRound": 11,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Victoria/Philippines/1501757",
+        "dealerImage": "1501757-3.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Victoria/Philippines/1501757",
+        "deliverTime": 1774700879465,
+        "eventType": "GP_ONE_CARD_DRAWN",
+        "tableID": 1008,
+        "gameRound": 11,
+        "gameShoe": 18382,
+        "iTime": 24,
+        "roundStartTime": 1774700844582,
+        "shuffle": 0,
+        "timestamp": 1774700881713
+      },
+      "roadInfo": {
+        "repaintTime": 1774700248512,
+        "tableID": 1008,
+        "gameShoe": 18382,
+        "gameRound": 10,
+        "winCounts": [
+          6,
+          3,
+          1
+        ],
+        "goodRoadType": 3,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [
+          "5_0",
+          "4_0",
+          "3_0",
+          "2_0"
+        ],
+        "currGoodRoadJson": [
+          "6_0",
+          "5_0",
+          "4_0",
+          "3_0"
+        ],
+        "bigRoads": [
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700833657
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700785748
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774700740858
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700690451
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700638652
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700546827
+          },
+          {
+            "showX": 0,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700500931
+          },
+          {
+            "showX": 0,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700455939
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700406513
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 1109,
+        "currentBet": 13522.4259108352
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 7,
+        "gameCode": 0,
+        "tableID": 1009,
+        "tableName": "C09",
+        "gameShoe": 20203,
+        "gameRound": 30,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Alexa/Philippines/1501631",
+        "dealerImage": "1501631-3.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Alexa/Philippines/1501631",
+        "deliverTime": 1774700881135,
+        "eventType": "GP_ONE_CARD_DRAWN",
+        "tableID": 1009,
+        "gameRound": 30,
+        "gameShoe": 20203,
+        "iTime": 24,
+        "roundStartTime": 1774700852400,
+        "shuffle": 0,
+        "timestamp": 1774700881713
+      },
+      "roadInfo": {
+        "repaintTime": 1774699465319,
+        "tableID": 1009,
+        "gameShoe": 20203,
+        "gameRound": 29,
+        "winCounts": [
+          14,
+          12,
+          3
+        ],
+        "goodRoadType": 8,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [],
+        "currGoodRoadJson": [
+          "15_0",
+          "14_0",
+          "14_1",
+          "13_0",
+          "13_1",
+          "13_2",
+          "12_0",
+          "11_0",
+          "11_1"
+        ],
+        "bigRoads": [
+          {
+            "showX": 15,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700841533
+          },
+          {
+            "showX": 14,
+            "showY": 1,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774700788954
+          },
+          {
+            "showX": 14,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700693632
+          },
+          {
+            "showX": 13,
+            "showY": 2,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700642316
+          },
+          {
+            "showX": 13,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700595995
+          },
+          {
+            "showX": 13,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700545852
+          },
+          {
+            "showX": 12,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700501045
+          },
+          {
+            "showX": 11,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700453789
+          },
+          {
+            "showX": 11,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700374917
+          },
+          {
+            "showX": 10,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700329354
+          },
+          {
+            "showX": 9,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700286985
+          },
+          {
+            "showX": 8,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700247677
+          },
+          {
+            "showX": 7,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700206296
+          },
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700119317
+          },
+          {
+            "showX": 5,
+            "showY": 2,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774700079637
+          },
+          {
+            "showX": 5,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700036478
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699991786
+          },
+          {
+            "showX": 4,
+            "showY": 3,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774699946423
+          },
+          {
+            "showX": 4,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699864419
+          },
+          {
+            "showX": 4,
+            "showY": 1,
+            "count": 0,
+            "road": 9,
+            "stampTime": 1774699820166
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699776494
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774699734890
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 10,
+            "stampTime": 1774699695320
+          },
+          {
+            "showX": 1,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699651028
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699609595
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699564979
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 1121,
+        "currentBet": 23132.865461719
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 7,
+        "gameCode": 0,
+        "tableID": 1010,
+        "tableName": "C10",
+        "gameShoe": 21884,
+        "gameRound": 19,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Natasha/Philippines/1501625",
+        "dealerImage": "1501625-3.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Natasha/Philippines/1501625",
+        "deliverTime": 1774700864679,
+        "eventType": "GP_NEW_GAME_START",
+        "tableID": 1010,
+        "gameRound": 19,
+        "gameShoe": 21884,
+        "iTime": 24,
+        "roundStartTime": 1774700864679,
+        "shuffle": 0,
+        "timestamp": 1774700881714
+      },
+      "roadInfo": {
+        "repaintTime": 1774700059712,
+        "tableID": 1010,
+        "gameShoe": 21884,
+        "gameRound": 18,
+        "winCounts": [
+          11,
+          6,
+          1
+        ],
+        "goodRoadType": 4,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [],
+        "currGoodRoadJson": [
+          "7_0",
+          "7_1",
+          "6_0",
+          "6_1",
+          "5_0",
+          "5_1",
+          "4_0",
+          "4_1"
+        ],
+        "bigRoads": [
+          {
+            "showX": 7,
+            "showY": 1,
+            "count": 0,
+            "road": 10,
+            "stampTime": 1774700859556
+          },
+          {
+            "showX": 7,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700821537
+          },
+          {
+            "showX": 6,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700781974
+          },
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700740297
+          },
+          {
+            "showX": 5,
+            "showY": 1,
+            "count": 0,
+            "road": 10,
+            "stampTime": 1774700702122
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774700662754
+          },
+          {
+            "showX": 4,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700576657
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700538713
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700499306
+          },
+          {
+            "showX": 2,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700454579
+          },
+          {
+            "showX": 2,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700412313
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700370398
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 10,
+            "stampTime": 1774700328630
+          },
+          {
+            "showX": 0,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700284285
+          },
+          {
+            "showX": 0,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700240693
+          },
+          {
+            "showX": 0,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700199913
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700158427
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 1220,
+        "currentBet": 8995.4212174812
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 1,
+        "gameCode": 0,
+        "tableID": 1,
+        "tableName": "1",
+        "gameShoe": 86471,
+        "gameRound": 58,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Ana/Chile/1501614",
+        "dealerImage": "1501614-2.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Ana/Chile/1501614",
+        "deliverTime": 1774700854987,
+        "eventType": "GP_NEW_GAME_START",
+        "tableID": 1,
+        "gameRound": 58,
+        "gameShoe": 86471,
+        "iTime": 24,
+        "roundStartTime": 1774700854987,
+        "shuffle": 0,
+        "timestamp": 1774700881714
+      },
+      "roadInfo": {
+        "repaintTime": 1774698119712,
+        "tableID": 1,
+        "gameShoe": 86471,
+        "gameRound": 57,
+        "winCounts": [
+          32,
+          19,
+          6
+        ],
+        "goodRoadType": 9,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [
+          "22_0",
+          "22_1",
+          "22_2",
+          "22_3"
+        ],
+        "currGoodRoadJson": [
+          "23_0",
+          "22_0",
+          "22_1",
+          "22_2",
+          "22_3",
+          "21_0",
+          "21_1",
+          "21_2",
+          "20_0",
+          "19_0",
+          "19_1"
+        ],
+        "bigRoads": [
+          {
+            "showX": 23,
+            "showY": 0,
+            "count": 0,
+            "road": 9,
+            "stampTime": 1774700849317
+          },
+          {
+            "showX": 22,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700805680
+          },
+          {
+            "showX": 22,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700756200
+          },
+          {
+            "showX": 22,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700707939
+          },
+          {
+            "showX": 22,
+            "showY": 0,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700666352
+          },
+          {
+            "showX": 21,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700624495
+          },
+          {
+            "showX": 21,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700575287
+          },
+          {
+            "showX": 21,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700526483
+          },
+          {
+            "showX": 20,
+            "showY": 0,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774700484078
+          },
+          {
+            "showX": 19,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700434405
+          },
+          {
+            "showX": 19,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700387871
+          },
+          {
+            "showX": 18,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700338134
+          },
+          {
+            "showX": 17,
+            "showY": 1,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774700291973
+          },
+          {
+            "showX": 17,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700197848
+          },
+          {
+            "showX": 16,
+            "showY": 1,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700152289
+          },
+          {
+            "showX": 16,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700109760
+          },
+          {
+            "showX": 15,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700069370
+          },
+          {
+            "showX": 15,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700027887
+          },
+          {
+            "showX": 14,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699978044
+          },
+          {
+            "showX": 13,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699931977
+          },
+          {
+            "showX": 12,
+            "showY": 4,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774699889957
+          },
+          {
+            "showX": 12,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699848438
+          },
+          {
+            "showX": 12,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699798116
+          },
+          {
+            "showX": 12,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699755864
+          },
+          {
+            "showX": 12,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699712148
+          },
+          {
+            "showX": 11,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699662348
+          },
+          {
+            "showX": 10,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699620410
+          },
+          {
+            "showX": 10,
+            "showY": 1,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774699569521
+          },
+          {
+            "showX": 10,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699526868
+          },
+          {
+            "showX": 9,
+            "showY": 0,
+            "count": 1,
+            "road": 13,
+            "stampTime": 1774699477567
+          },
+          {
+            "showX": 8,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774699379358
+          },
+          {
+            "showX": 7,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699284541
+          },
+          {
+            "showX": 6,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699242639
+          },
+          {
+            "showX": 6,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699197184
+          },
+          {
+            "showX": 6,
+            "showY": 1,
+            "count": 0,
+            "road": 3,
+            "stampTime": 1774699152556
+          },
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699106592
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699063796
+          },
+          {
+            "showX": 4,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699017983
+          },
+          {
+            "showX": 4,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698968068
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698925802
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698879871
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698836908
+          },
+          {
+            "showX": 1,
+            "showY": 2,
+            "count": 0,
+            "road": 10,
+            "stampTime": 1774698793615
+          },
+          {
+            "showX": 1,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698743681
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698692584
+          },
+          {
+            "showX": 0,
+            "showY": 5,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698635958
+          },
+          {
+            "showX": 0,
+            "showY": 4,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774698582967
+          },
+          {
+            "showX": 0,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698470832
+          },
+          {
+            "showX": 0,
+            "showY": 2,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774698417486
+          },
+          {
+            "showX": 0,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698367578
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 2,
+            "road": 4,
+            "stampTime": 1774698314501
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 1012,
+        "currentBet": 9906.9760771001
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 1,
+        "gameCode": 0,
+        "tableID": 2,
+        "tableName": "2",
+        "gameShoe": 84800,
+        "gameRound": 1,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "GEMMA/Argentina/1501668",
+        "dealerImage": "1501668-2.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "GEMMA/Argentina/1501668",
+        "deliverTime": 1774700874747,
+        "eventType": "GP_WINNER",
+        "tableID": 2,
+        "gameRound": 1,
+        "gameShoe": 84800,
+        "iTime": 24,
+        "roundStartTime": 1774700836504,
+        "shuffle": 0,
+        "timestamp": 1774700881714
+      },
+      "roadInfo": {
+        "repaintTime": 1774700797312,
+        "tableID": 2,
+        "gameShoe": 84800,
+        "gameRound": 1,
+        "winCounts": [
+          1,
+          0,
+          0
+        ],
+        "goodRoadType": 0,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [],
+        "currGoodRoadJson": [],
+        "bigRoads": [
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700874981
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 180,
+        "currentBet": 474.2174378035
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 1,
+        "gameCode": 0,
+        "tableID": 3,
+        "tableName": "3",
+        "gameShoe": 85867,
+        "gameRound": 4,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Liv/Mexico/1501457",
+        "dealerImage": "1501457-2.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Liv/Mexico/1501457",
+        "deliverTime": 1774700858663,
+        "eventType": "GP_NEW_GAME_START",
+        "tableID": 3,
+        "gameRound": 4,
+        "gameShoe": 85867,
+        "iTime": 24,
+        "roundStartTime": 1774700858663,
+        "shuffle": 0,
+        "timestamp": 1774700881715
+      },
+      "roadInfo": {
+        "repaintTime": 1774700702912,
+        "tableID": 3,
+        "gameShoe": 85867,
+        "gameRound": 3,
+        "winCounts": [
+          0,
+          3,
+          0
+        ],
+        "goodRoadType": 0,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [],
+        "currGoodRoadJson": [],
+        "bigRoads": [
+          {
+            "showX": 0,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700850214
+          },
+          {
+            "showX": 0,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700806470
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700761974
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 396,
+        "currentBet": 14684.8279071434
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 1,
+        "gameCode": 0,
+        "tableID": 4,
+        "tableName": "4",
+        "gameShoe": 86157,
+        "gameRound": 18,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "KATTE/Mexico/1501703",
+        "dealerImage": "1501703-2.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "KATTE/Mexico/1501703",
+        "deliverTime": 1774700864317,
+        "eventType": "GP_NEW_GAME_START",
+        "tableID": 4,
+        "gameRound": 18,
+        "gameShoe": 86157,
+        "iTime": 24,
+        "roundStartTime": 1774700864317,
+        "shuffle": 0,
+        "timestamp": 1774700881715
+      },
+      "roadInfo": {
+        "repaintTime": 1774700098112,
+        "tableID": 4,
+        "gameShoe": 86157,
+        "gameRound": 17,
+        "winCounts": [
+          9,
+          6,
+          2
+        ],
+        "goodRoadType": 3,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [
+          "10_0",
+          "9_0",
+          "8_0",
+          "7_0"
+        ],
+        "currGoodRoadJson": [
+          "11_0",
+          "10_0",
+          "9_0",
+          "8_0"
+        ],
+        "bigRoads": [
+          {
+            "showX": 11,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700855921
+          },
+          {
+            "showX": 10,
+            "showY": 0,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700816341
+          },
+          {
+            "showX": 9,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700775287
+          },
+          {
+            "showX": 8,
+            "showY": 0,
+            "count": 1,
+            "road": 5,
+            "stampTime": 1774700728056
+          },
+          {
+            "showX": 7,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700637615
+          },
+          {
+            "showX": 6,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700592389
+          },
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700552723
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700512681
+          },
+          {
+            "showX": 4,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700467883
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700429411
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700390710
+          },
+          {
+            "showX": 2,
+            "showY": 1,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700348447
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700266509
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 10,
+            "stampTime": 1774700219854
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700174203
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 561,
+        "currentBet": 4186.4159193171
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 1,
+        "gameCode": 0,
+        "tableID": 5,
+        "tableName": "5",
+        "gameShoe": 85573,
+        "gameRound": 55,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Skyler/Brazil/1501447",
+        "dealerImage": "1501447-2.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Skyler/Brazil/1501447",
+        "deliverTime": 1774700869580,
+        "eventType": "GP_NEW_GAME_START",
+        "tableID": 5,
+        "gameRound": 55,
+        "gameShoe": 85573,
+        "iTime": 24,
+        "roundStartTime": 1774700869580,
+        "shuffle": 0,
+        "timestamp": 1774700881715
+      },
+      "roadInfo": {
+        "repaintTime": 1774698494112,
+        "tableID": 5,
+        "gameShoe": 85573,
+        "gameRound": 54,
+        "winCounts": [
+          26,
+          21,
+          7
+        ],
+        "goodRoadType": 2,
+        "goodRoadCount": 4,
+        "prevGoodRoadJson": [
+          "19_0",
+          "19_1",
+          "19_2",
+          "18_0",
+          "17_0",
+          "17_1",
+          "16_0",
+          "16_1",
+          "16_2",
+          "16_3",
+          "15_0",
+          "15_1",
+          "15_2"
+        ],
+        "currGoodRoadJson": [
+          "19_0",
+          "19_1",
+          "19_2",
+          "19_3"
+        ],
+        "bigRoads": [
+          {
+            "showX": 19,
+            "showY": 3,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700864510
+          },
+          {
+            "showX": 19,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700825159
+          },
+          {
+            "showX": 19,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700774491
+          },
+          {
+            "showX": 19,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700725472
+          },
+          {
+            "showX": 18,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700682290
+          },
+          {
+            "showX": 17,
+            "showY": 1,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774700640988
+          },
+          {
+            "showX": 17,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700556345
+          },
+          {
+            "showX": 16,
+            "showY": 3,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700512063
+          },
+          {
+            "showX": 16,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700467313
+          },
+          {
+            "showX": 16,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700423129
+          },
+          {
+            "showX": 16,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700382184
+          },
+          {
+            "showX": 15,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700338673
+          },
+          {
+            "showX": 15,
+            "showY": 1,
+            "count": 0,
+            "road": 9,
+            "stampTime": 1774700297796
+          },
+          {
+            "showX": 15,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700256153
+          },
+          {
+            "showX": 16,
+            "showY": 5,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700208797
+          },
+          {
+            "showX": 15,
+            "showY": 5,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700160717
+          },
+          {
+            "showX": 14,
+            "showY": 5,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700117851
+          },
+          {
+            "showX": 14,
+            "showY": 4,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700034727
+          },
+          {
+            "showX": 14,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699993973
+          },
+          {
+            "showX": 14,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699953745
+          },
+          {
+            "showX": 14,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699907210
+          },
+          {
+            "showX": 14,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774699861420
+          },
+          {
+            "showX": 13,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699772542
+          },
+          {
+            "showX": 13,
+            "showY": 0,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774699724294
+          },
+          {
+            "showX": 12,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699643125
+          },
+          {
+            "showX": 11,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699597151
+          },
+          {
+            "showX": 11,
+            "showY": 0,
+            "count": 0,
+            "road": 9,
+            "stampTime": 1774699548683
+          },
+          {
+            "showX": 10,
+            "showY": 4,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774699508481
+          },
+          {
+            "showX": 10,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699422706
+          },
+          {
+            "showX": 10,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699377075
+          },
+          {
+            "showX": 10,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699337673
+          },
+          {
+            "showX": 10,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774699292823
+          },
+          {
+            "showX": 9,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699208296
+          },
+          {
+            "showX": 8,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699167679
+          },
+          {
+            "showX": 7,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699125824
+          },
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699081266
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699031930
+          },
+          {
+            "showX": 4,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698983388
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774698939285
+          },
+          {
+            "showX": 3,
+            "showY": 3,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698893559
+          },
+          {
+            "showX": 3,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698854233
+          },
+          {
+            "showX": 3,
+            "showY": 1,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774698808530
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698728501
+          },
+          {
+            "showX": 2,
+            "showY": 1,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774698679127
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698635795
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698595660
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698551506
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 563,
+        "currentBet": 4088.9905225757
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 1,
+        "gameCode": 0,
+        "tableID": 6,
+        "tableName": "6",
+        "gameShoe": 57680,
+        "gameRound": 7,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Belle/France/1501715",
+        "dealerImage": "1501715-2.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Belle/France/1501715",
+        "deliverTime": 1774700864235,
+        "eventType": "GP_WINNER",
+        "tableID": 6,
+        "gameRound": 6,
+        "gameShoe": 57680,
+        "iTime": 24,
+        "roundStartTime": 1774700816411,
+        "shuffle": 0,
+        "timestamp": 1774700881716
+      },
+      "roadInfo": {
+        "repaintTime": 1774700495719,
+        "tableID": 6,
+        "gameShoe": 57680,
+        "gameRound": 6,
+        "winCounts": [
+          4,
+          2,
+          0
+        ],
+        "goodRoadType": 0,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [],
+        "currGoodRoadJson": [],
+        "bigRoads": [
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700864388
+          },
+          {
+            "showX": 2,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700804315
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700752888
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700692139
+          },
+          {
+            "showX": 0,
+            "showY": 1,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700636385
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700583521
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 134,
+        "currentBet": 0
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 1,
+        "gameCode": 0,
+        "tableID": 7,
+        "tableName": "7",
+        "gameShoe": 46610,
+        "gameRound": 55,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Beth/Colombia/1501676",
+        "dealerImage": "1501676-2.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Beth/Colombia/1501676",
+        "deliverTime": 1774700879594,
+        "eventType": "GP_RANDOM_PAY",
+        "tableID": 7,
+        "gameRound": 55,
+        "gameShoe": 46610,
+        "iTime": 24,
+        "roundStartTime": 1774700854278,
+        "shuffle": 0,
+        "timestamp": 1774700881716
+      },
+      "roadInfo": {
+        "repaintTime": 1774698226912,
+        "tableID": 7,
+        "gameShoe": 46610,
+        "gameRound": 54,
+        "winCounts": [
+          23,
+          26,
+          5
+        ],
+        "goodRoadType": 0,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [
+          "22_0",
+          "21_0",
+          "21_1",
+          "21_2",
+          "21_3",
+          "21_4",
+          "20_0",
+          "19_0",
+          "18_0"
+        ],
+        "currGoodRoadJson": [],
+        "bigRoads": [
+          {
+            "showX": 22,
+            "showY": 1,
+            "count": 1,
+            "road": 13,
+            "stampTime": 1774700840755
+          },
+          {
+            "showX": 22,
+            "showY": 0,
+            "count": 0,
+            "road": 10,
+            "stampTime": 1774700738890
+          },
+          {
+            "showX": 21,
+            "showY": 4,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700679249
+          },
+          {
+            "showX": 21,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700574665
+          },
+          {
+            "showX": 21,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700523473
+          },
+          {
+            "showX": 21,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700468836
+          },
+          {
+            "showX": 21,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700416138
+          },
+          {
+            "showX": 20,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700364302
+          },
+          {
+            "showX": 19,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700315601
+          },
+          {
+            "showX": 18,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700214194
+          },
+          {
+            "showX": 17,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700157032
+          },
+          {
+            "showX": 16,
+            "showY": 4,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774700100770
+          },
+          {
+            "showX": 16,
+            "showY": 3,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699999541
+          },
+          {
+            "showX": 16,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699940485
+          },
+          {
+            "showX": 16,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699866148
+          },
+          {
+            "showX": 16,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699823468
+          },
+          {
+            "showX": 15,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699771846
+          },
+          {
+            "showX": 15,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699725108
+          },
+          {
+            "showX": 15,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699682088
+          },
+          {
+            "showX": 14,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699635993
+          },
+          {
+            "showX": 13,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699589951
+          },
+          {
+            "showX": 13,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699539897
+          },
+          {
+            "showX": 13,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699496802
+          },
+          {
+            "showX": 12,
+            "showY": 1,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774699448867
+          },
+          {
+            "showX": 12,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699363129
+          },
+          {
+            "showX": 11,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699317061
+          },
+          {
+            "showX": 11,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699272197
+          },
+          {
+            "showX": 10,
+            "showY": 5,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699226426
+          },
+          {
+            "showX": 10,
+            "showY": 4,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699184088
+          },
+          {
+            "showX": 10,
+            "showY": 3,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699142889
+          },
+          {
+            "showX": 10,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699099643
+          },
+          {
+            "showX": 10,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699057306
+          },
+          {
+            "showX": 10,
+            "showY": 0,
+            "count": 0,
+            "road": 10,
+            "stampTime": 1774699012515
+          },
+          {
+            "showX": 9,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698968442
+          },
+          {
+            "showX": 8,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698924034
+          },
+          {
+            "showX": 8,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698880439
+          },
+          {
+            "showX": 8,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698836085
+          },
+          {
+            "showX": 7,
+            "showY": 1,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774698792662
+          },
+          {
+            "showX": 7,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698746308
+          },
+          {
+            "showX": 6,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698700805
+          },
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698651396
+          },
+          {
+            "showX": 5,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698606705
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698561568
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 9,
+            "stampTime": 1774698519613
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774698475527
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698427615
+          },
+          {
+            "showX": 1,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698380752
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774698337016
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698290086
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 217,
+        "currentBet": 5372.8993871001
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 1,
+        "gameCode": 0,
+        "tableID": 8,
+        "tableName": "8",
+        "gameShoe": 44682,
+        "gameRound": 58,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Mafer/Mexico/1501136",
+        "dealerImage": "1501136-2.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Mafer/Mexico/1501136",
+        "deliverTime": 1774700881166,
+        "eventType": "GP_ONE_CARD_DRAWN",
+        "tableID": 8,
+        "gameRound": 58,
+        "gameShoe": 44682,
+        "iTime": 24,
+        "roundStartTime": 1774700839911,
+        "shuffle": 0,
+        "timestamp": 1774700881717
+      },
+      "roadInfo": {
+        "repaintTime": 1774698118112,
+        "tableID": 8,
+        "gameShoe": 44682,
+        "gameRound": 57,
+        "winCounts": [
+          26,
+          26,
+          5
+        ],
+        "goodRoadType": 5,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [
+          "30_0",
+          "30_1",
+          "29_0",
+          "29_1",
+          "29_2",
+          "29_3",
+          "29_4",
+          "29_5",
+          "28_0",
+          "28_1"
+        ],
+        "currGoodRoadJson": [
+          "30_0",
+          "30_1",
+          "30_2",
+          "29_0",
+          "29_1",
+          "29_2",
+          "29_3",
+          "29_4",
+          "29_5",
+          "28_0",
+          "28_1"
+        ],
+        "bigRoads": [
+          {
+            "showX": 30,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700831082
+          },
+          {
+            "showX": 30,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700786094
+          },
+          {
+            "showX": 30,
+            "showY": 0,
+            "count": 0,
+            "road": 10,
+            "stampTime": 1774700741184
+          },
+          {
+            "showX": 29,
+            "showY": 5,
+            "count": 0,
+            "road": 3,
+            "stampTime": 1774700692762
+          },
+          {
+            "showX": 29,
+            "showY": 4,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700640107
+          },
+          {
+            "showX": 29,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700596887
+          },
+          {
+            "showX": 29,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700539371
+          },
+          {
+            "showX": 29,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700487411
+          },
+          {
+            "showX": 29,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700437416
+          },
+          {
+            "showX": 28,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700388966
+          },
+          {
+            "showX": 28,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700334048
+          },
+          {
+            "showX": 27,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700288039
+          },
+          {
+            "showX": 26,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700192789
+          },
+          {
+            "showX": 25,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700138348
+          },
+          {
+            "showX": 25,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700090701
+          },
+          {
+            "showX": 24,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699992327
+          },
+          {
+            "showX": 24,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699939663
+          },
+          {
+            "showX": 23,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699874941
+          },
+          {
+            "showX": 22,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699834950
+          },
+          {
+            "showX": 21,
+            "showY": 0,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774699788053
+          },
+          {
+            "showX": 20,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699739460
+          },
+          {
+            "showX": 19,
+            "showY": 0,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774699691365
+          },
+          {
+            "showX": 18,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699644932
+          },
+          {
+            "showX": 17,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699595181
+          },
+          {
+            "showX": 16,
+            "showY": 0,
+            "count": 0,
+            "road": 9,
+            "stampTime": 1774699545025
+          },
+          {
+            "showX": 15,
+            "showY": 0,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774699498213
+          },
+          {
+            "showX": 14,
+            "showY": 1,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774699456832
+          },
+          {
+            "showX": 14,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699375759
+          },
+          {
+            "showX": 13,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699332798
+          },
+          {
+            "showX": 13,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699287556
+          },
+          {
+            "showX": 12,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699241655
+          },
+          {
+            "showX": 12,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699199583
+          },
+          {
+            "showX": 11,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699148642
+          },
+          {
+            "showX": 11,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699099198
+          },
+          {
+            "showX": 10,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699053582
+          },
+          {
+            "showX": 9,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774699010925
+          },
+          {
+            "showX": 8,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698927041
+          },
+          {
+            "showX": 7,
+            "showY": 1,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774698882797
+          },
+          {
+            "showX": 7,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698811092
+          },
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698765350
+          },
+          {
+            "showX": 5,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698721485
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698679056
+          },
+          {
+            "showX": 4,
+            "showY": 3,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698636494
+          },
+          {
+            "showX": 4,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698575432
+          },
+          {
+            "showX": 4,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698533796
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698484499
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698441326
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698394166
+          },
+          {
+            "showX": 1,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774698350542
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774698304011
+          },
+          {
+            "showX": 0,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698221793
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774698175530
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 284,
+        "currentBet": 4076.7344036313
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 1,
+        "gameCode": 0,
+        "tableID": 10,
+        "tableName": "10",
+        "gameShoe": 29176,
+        "gameRound": 14,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Luna/Mexico/1501321",
+        "dealerImage": "1501321-2.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Luna/Mexico/1501321",
+        "deliverTime": 1774700877786,
+        "eventType": "GP_WINNER",
+        "tableID": 10,
+        "gameRound": 14,
+        "gameShoe": 29176,
+        "iTime": 24,
+        "roundStartTime": 1774700839405,
+        "shuffle": 0,
+        "timestamp": 1774700881717
+      },
+      "roadInfo": {
+        "repaintTime": 1774700196519,
+        "tableID": 10,
+        "gameShoe": 29176,
+        "gameRound": 14,
+        "winCounts": [
+          5,
+          7,
+          2
+        ],
+        "goodRoadType": 0,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [],
+        "currGoodRoadJson": [],
+        "bigRoads": [
+          {
+            "showX": 5,
+            "showY": 2,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700877939
+          },
+          {
+            "showX": 5,
+            "showY": 1,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774700833299
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700787616
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700706248
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700664100
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700621468
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700578129
+          },
+          {
+            "showX": 0,
+            "showY": 4,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774700532034
+          },
+          {
+            "showX": 0,
+            "showY": 3,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700441598
+          },
+          {
+            "showX": 0,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700397066
+          },
+          {
+            "showX": 0,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700354179
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700310471
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 210,
+        "currentBet": 2124.2763311134
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 7,
+        "gameCode": 0,
+        "tableID": 1001,
+        "tableName": "C01",
+        "gameShoe": 22166,
+        "gameRound": 13,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Cafe/Vietnam/1501636",
+        "dealerImage": "1501636-3.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Cafe/Vietnam/1501636",
+        "deliverTime": 1774700869072,
+        "eventType": "GP_WINNER",
+        "tableID": 1001,
+        "gameRound": 12,
+        "gameShoe": 22166,
+        "iTime": 24,
+        "roundStartTime": 1774700834474,
+        "shuffle": 0,
+        "timestamp": 1774700881718
+      },
+      "roadInfo": {
+        "repaintTime": 1774700226112,
+        "tableID": 1001,
+        "gameShoe": 22166,
+        "gameRound": 12,
+        "winCounts": [
+          6,
+          5,
+          1
+        ],
+        "goodRoadType": 0,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [],
+        "currGoodRoadJson": [],
+        "bigRoads": [
+          {
+            "showX": 5,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700869110
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700823342
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700773560
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700720284
+          },
+          {
+            "showX": 2,
+            "showY": 3,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700669391
+          },
+          {
+            "showX": 2,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700625034
+          },
+          {
+            "showX": 2,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700580268
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700536077
+          },
+          {
+            "showX": 1,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700491205
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 9,
+            "stampTime": 1774700445939
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 1,
+            "road": 5,
+            "stampTime": 1774700366959
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 2116,
+        "currentBet": 0
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 7,
+        "gameCode": 0,
+        "tableID": 1006,
+        "tableName": "C06",
+        "gameShoe": 18354,
+        "gameRound": 26,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Elina/Vietnam/1501713",
+        "dealerImage": "1501713-3.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Elina/Vietnam/1501713",
+        "deliverTime": 1774700871604,
+        "eventType": "GP_NEW_GAME_START",
+        "tableID": 1006,
+        "gameRound": 26,
+        "gameShoe": 18354,
+        "iTime": 24,
+        "roundStartTime": 1774700871604,
+        "shuffle": 0,
+        "timestamp": 1774700881718
+      },
+      "roadInfo": {
+        "repaintTime": 1774699744512,
+        "tableID": 1006,
+        "gameShoe": 18354,
+        "gameRound": 25,
+        "winCounts": [
+          17,
+          6,
+          2
+        ],
+        "goodRoadType": 0,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [],
+        "currGoodRoadJson": [],
+        "bigRoads": [
+          {
+            "showX": 10,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700863815
+          },
+          {
+            "showX": 9,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700821729
+          },
+          {
+            "showX": 8,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700778588
+          },
+          {
+            "showX": 7,
+            "showY": 1,
+            "count": 0,
+            "road": 9,
+            "stampTime": 1774700736548
+          },
+          {
+            "showX": 7,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700692254
+          },
+          {
+            "showX": 6,
+            "showY": 5,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700646894
+          },
+          {
+            "showX": 6,
+            "showY": 4,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700596328
+          },
+          {
+            "showX": 6,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700552115
+          },
+          {
+            "showX": 6,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700510733
+          },
+          {
+            "showX": 6,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700467999
+          },
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700427915
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700388130
+          },
+          {
+            "showX": 4,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700328589
+          },
+          {
+            "showX": 4,
+            "showY": 2,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700285997
+          },
+          {
+            "showX": 4,
+            "showY": 1,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700243251
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700158193
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700119447
+          },
+          {
+            "showX": 2,
+            "showY": 2,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774700078688
+          },
+          {
+            "showX": 2,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700038763
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700001945
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699964130
+          },
+          {
+            "showX": 0,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699925915
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 1,
+            "road": 6,
+            "stampTime": 1774699884567
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 2922,
+        "currentBet": 8034.9913322939
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 7,
+        "gameCode": 0,
+        "tableID": 1011,
+        "tableName": "C11",
+        "gameShoe": 17888,
+        "gameRound": 35,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Irene/Korea/1501607",
+        "dealerImage": "1501607-3.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Irene/Korea/1501607",
+        "deliverTime": 1774700880130,
+        "eventType": "GP_ONE_CARD_DRAWN",
+        "tableID": 1011,
+        "gameRound": 35,
+        "gameShoe": 17888,
+        "iTime": 24,
+        "roundStartTime": 1774700848678,
+        "shuffle": 0,
+        "timestamp": 1774700881719
+      },
+      "roadInfo": {
+        "repaintTime": 1774699454912,
+        "tableID": 1011,
+        "gameShoe": 17888,
+        "gameRound": 34,
+        "winCounts": [
+          17,
+          16,
+          1
+        ],
+        "goodRoadType": 1,
+        "goodRoadCount": 8,
+        "prevGoodRoadJson": [
+          "11_0",
+          "11_1",
+          "11_2",
+          "11_3",
+          "11_4",
+          "11_5",
+          "12_5"
+        ],
+        "currGoodRoadJson": [
+          "11_0",
+          "11_1",
+          "11_2",
+          "11_3",
+          "11_4",
+          "11_5",
+          "12_5",
+          "13_5"
+        ],
+        "bigRoads": [
+          {
+            "showX": 13,
+            "showY": 5,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700844158
+          },
+          {
+            "showX": 12,
+            "showY": 5,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700807292
+          },
+          {
+            "showX": 11,
+            "showY": 5,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700727373
+          },
+          {
+            "showX": 11,
+            "showY": 4,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700683981
+          },
+          {
+            "showX": 11,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700645963
+          },
+          {
+            "showX": 11,
+            "showY": 2,
+            "count": 0,
+            "road": 3,
+            "stampTime": 1774700605263
+          },
+          {
+            "showX": 11,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700563049
+          },
+          {
+            "showX": 11,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700521257
+          },
+          {
+            "showX": 10,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700483065
+          },
+          {
+            "showX": 9,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700440861
+          },
+          {
+            "showX": 9,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700403926
+          },
+          {
+            "showX": 8,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700360233
+          },
+          {
+            "showX": 8,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700323565
+          },
+          {
+            "showX": 7,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700285202
+          },
+          {
+            "showX": 6,
+            "showY": 2,
+            "count": 0,
+            "road": 9,
+            "stampTime": 1774700244697
+          },
+          {
+            "showX": 6,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700204492
+          },
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700163917
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700125986
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700086763
+          },
+          {
+            "showX": 3,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700047596
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774700009516
+          },
+          {
+            "showX": 2,
+            "showY": 3,
+            "count": 0,
+            "road": 9,
+            "stampTime": 1774699971547
+          },
+          {
+            "showX": 2,
+            "showY": 2,
+            "count": 0,
+            "road": 9,
+            "stampTime": 1774699932373
+          },
+          {
+            "showX": 2,
+            "showY": 1,
+            "count": 0,
+            "road": 9,
+            "stampTime": 1774699894529
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699857720
+          },
+          {
+            "showX": 1,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699820995
+          },
+          {
+            "showX": 1,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699781452
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699739969
+          },
+          {
+            "showX": 0,
+            "showY": 4,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699699366
+          },
+          {
+            "showX": 0,
+            "showY": 3,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699661327
+          },
+          {
+            "showX": 0,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699618877
+          },
+          {
+            "showX": 0,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699577972
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699538821
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 739,
+        "currentBet": 12461.2923423544
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 7,
+        "gameCode": 0,
+        "tableID": 1012,
+        "tableName": "C12",
+        "gameShoe": 16099,
+        "gameRound": 32,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Anna/Korea/1501628",
+        "dealerImage": "1501628-3.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Anna/Korea/1501628",
+        "deliverTime": 1774700864921,
+        "eventType": "GP_NEW_GAME_START",
+        "tableID": 1012,
+        "gameRound": 32,
+        "gameShoe": 16099,
+        "iTime": 24,
+        "roundStartTime": 1774700864921,
+        "shuffle": 0,
+        "timestamp": 1774700881719
+      },
+      "roadInfo": {
+        "repaintTime": 1774699488539,
+        "tableID": 1012,
+        "gameShoe": 16099,
+        "gameRound": 31,
+        "winCounts": [
+          14,
+          11,
+          6
+        ],
+        "goodRoadType": 5,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [],
+        "currGoodRoadJson": [
+          "11_0",
+          "11_1",
+          "10_0",
+          "10_1",
+          "10_2",
+          "10_3",
+          "10_4",
+          "10_5",
+          "11_5",
+          "12_5",
+          "13_5",
+          "9_0",
+          "9_1"
+        ],
+        "bigRoads": [
+          {
+            "showX": 11,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700859405
+          },
+          {
+            "showX": 11,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700814447
+          },
+          {
+            "showX": 13,
+            "showY": 5,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700774733
+          },
+          {
+            "showX": 12,
+            "showY": 5,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700692710
+          },
+          {
+            "showX": 11,
+            "showY": 5,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700651068
+          },
+          {
+            "showX": 10,
+            "showY": 5,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700563491
+          },
+          {
+            "showX": 10,
+            "showY": 4,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700517546
+          },
+          {
+            "showX": 10,
+            "showY": 3,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700469516
+          },
+          {
+            "showX": 10,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700420527
+          },
+          {
+            "showX": 10,
+            "showY": 1,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700376970
+          },
+          {
+            "showX": 10,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700323844
+          },
+          {
+            "showX": 9,
+            "showY": 1,
+            "count": 0,
+            "road": 9,
+            "stampTime": 1774700281770
+          },
+          {
+            "showX": 9,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700239942
+          },
+          {
+            "showX": 8,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700199640
+          },
+          {
+            "showX": 7,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700159081
+          },
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700115823
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700027224
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774699985201
+          },
+          {
+            "showX": 3,
+            "showY": 1,
+            "count": 2,
+            "road": 12,
+            "stampTime": 1774699941987
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774699817815
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774699734352
+          },
+          {
+            "showX": 1,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699692582
+          },
+          {
+            "showX": 1,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699655905
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699613952
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699576149
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 238,
+        "currentBet": 1087.2037489546
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 7,
+        "gameCode": 0,
+        "tableID": 1013,
+        "tableName": "C13",
+        "gameShoe": 11527,
+        "gameRound": 34,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Hana/Japan/1501736",
+        "dealerImage": "1501736-3.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Hana/Japan/1501736",
+        "deliverTime": 1774700878052,
+        "eventType": "GP_ONE_CARD_DRAWN",
+        "tableID": 1013,
+        "gameRound": 34,
+        "gameShoe": 11527,
+        "iTime": 24,
+        "roundStartTime": 1774700849097,
+        "shuffle": 0,
+        "timestamp": 1774700881719
+      },
+      "roadInfo": {
+        "repaintTime": 1774699430912,
+        "tableID": 1013,
+        "gameShoe": 11527,
+        "gameRound": 33,
+        "winCounts": [
+          17,
+          11,
+          5
+        ],
+        "goodRoadType": 0,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [
+          "16_0",
+          "15_0",
+          "15_1",
+          "14_0",
+          "13_0",
+          "12_0"
+        ],
+        "currGoodRoadJson": [],
+        "bigRoads": [
+          {
+            "showX": 16,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700843983
+          },
+          {
+            "showX": 16,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700804481
+          },
+          {
+            "showX": 15,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700760880
+          },
+          {
+            "showX": 15,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700714850
+          },
+          {
+            "showX": 14,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700669050
+          },
+          {
+            "showX": 13,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700625100
+          },
+          {
+            "showX": 12,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700582276
+          },
+          {
+            "showX": 11,
+            "showY": 0,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774700498991
+          },
+          {
+            "showX": 10,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700415485
+          },
+          {
+            "showX": 9,
+            "showY": 0,
+            "count": 0,
+            "road": 9,
+            "stampTime": 1774700375745
+          },
+          {
+            "showX": 8,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700336090
+          },
+          {
+            "showX": 7,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700295525
+          },
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700256371
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700173797
+          },
+          {
+            "showX": 4,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700130557
+          },
+          {
+            "showX": 4,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700092054
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700053212
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700010325
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699966583
+          },
+          {
+            "showX": 1,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699924693
+          },
+          {
+            "showX": 1,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699884336
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699845614
+          },
+          {
+            "showX": 0,
+            "showY": 5,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774699801766
+          },
+          {
+            "showX": 0,
+            "showY": 4,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699723745
+          },
+          {
+            "showX": 0,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699679933
+          },
+          {
+            "showX": 0,
+            "showY": 2,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774699640001
+          },
+          {
+            "showX": 0,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699599983
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 1,
+            "road": 5,
+            "stampTime": 1774699561515
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 226,
+        "currentBet": 1461.8975763466
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 7,
+        "gameCode": 0,
+        "tableID": 1014,
+        "tableName": "C14",
+        "gameShoe": 7746,
+        "gameRound": 31,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "K/Korea/1501747",
+        "dealerImage": "1501747-3.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "K/Korea/1501747",
+        "deliverTime": 1774700870922,
+        "eventType": "GP_NEW_GAME_START",
+        "tableID": 1014,
+        "gameRound": 31,
+        "gameShoe": 7746,
+        "iTime": 24,
+        "roundStartTime": 1774700870922,
+        "shuffle": 0,
+        "timestamp": 1774700881720
+      },
+      "roadInfo": {
+        "repaintTime": 1774699538112,
+        "tableID": 1014,
+        "gameShoe": 7746,
+        "gameRound": 30,
+        "winCounts": [
+          16,
+          12,
+          2
+        ],
+        "goodRoadType": 0,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [],
+        "currGoodRoadJson": [],
+        "bigRoads": [
+          {
+            "showX": 12,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700863958
+          },
+          {
+            "showX": 12,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700822406
+          },
+          {
+            "showX": 11,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700778955
+          },
+          {
+            "showX": 10,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700734369
+          },
+          {
+            "showX": 10,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700689692
+          },
+          {
+            "showX": 9,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700651129
+          },
+          {
+            "showX": 9,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700611412
+          },
+          {
+            "showX": 8,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700569194
+          },
+          {
+            "showX": 7,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700529493
+          },
+          {
+            "showX": 7,
+            "showY": 0,
+            "count": 0,
+            "road": 10,
+            "stampTime": 1774700486784
+          },
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700441312
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700401793
+          },
+          {
+            "showX": 4,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700361615
+          },
+          {
+            "showX": 4,
+            "showY": 2,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700322922
+          },
+          {
+            "showX": 4,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700237607
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700195339
+          },
+          {
+            "showX": 3,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700149671
+          },
+          {
+            "showX": 3,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700108796
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700067832
+          },
+          {
+            "showX": 2,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700022926
+          },
+          {
+            "showX": 2,
+            "showY": 2,
+            "count": 1,
+            "road": 5,
+            "stampTime": 1774699978202
+          },
+          {
+            "showX": 2,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699888732
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699845343
+          },
+          {
+            "showX": 1,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699801840
+          },
+          {
+            "showX": 1,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699755677
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699711903
+          },
+          {
+            "showX": 0,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699671978
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699629056
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 229,
+        "currentBet": 1068.038485293
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 7,
+        "gameCode": 0,
+        "tableID": 1015,
+        "tableName": "C15",
+        "gameShoe": 10228,
+        "gameRound": 42,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Fanta/Vietnam/1501553",
+        "dealerImage": "1501553-3.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Fanta/Vietnam/1501553",
+        "deliverTime": 1774700879575,
+        "eventType": "GP_RANDOM_PAY",
+        "tableID": 1015,
+        "gameRound": 42,
+        "gameShoe": 10228,
+        "iTime": 24,
+        "roundStartTime": 1774700854230,
+        "shuffle": 0,
+        "timestamp": 1774700881720
+      },
+      "roadInfo": {
+        "repaintTime": 1774698994112,
+        "tableID": 1015,
+        "gameShoe": 10228,
+        "gameRound": 41,
+        "winCounts": [
+          20,
+          13,
+          8
+        ],
+        "goodRoadType": 11,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [
+          "14_0",
+          "13_0",
+          "12_0",
+          "12_1",
+          "11_0",
+          "10_0",
+          "9_0"
+        ],
+        "currGoodRoadJson": [
+          "15_0",
+          "14_0",
+          "13_0",
+          "12_0",
+          "12_1",
+          "11_0"
+        ],
+        "bigRoads": [
+          {
+            "showX": 15,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700846177
+          },
+          {
+            "showX": 14,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700803348
+          },
+          {
+            "showX": 13,
+            "showY": 0,
+            "count": 0,
+            "road": 10,
+            "stampTime": 1774700760529
+          },
+          {
+            "showX": 12,
+            "showY": 1,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700718605
+          },
+          {
+            "showX": 12,
+            "showY": 0,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774700679158
+          },
+          {
+            "showX": 11,
+            "showY": 0,
+            "count": 0,
+            "road": 9,
+            "stampTime": 1774700594342
+          },
+          {
+            "showX": 10,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700553101
+          },
+          {
+            "showX": 9,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700507987
+          },
+          {
+            "showX": 8,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700464086
+          },
+          {
+            "showX": 8,
+            "showY": 2,
+            "count": 1,
+            "road": 6,
+            "stampTime": 1774700422723
+          },
+          {
+            "showX": 8,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700337733
+          },
+          {
+            "showX": 8,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700292239
+          },
+          {
+            "showX": 7,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700249449
+          },
+          {
+            "showX": 6,
+            "showY": 4,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700209457
+          },
+          {
+            "showX": 6,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700164095
+          },
+          {
+            "showX": 6,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700125908
+          },
+          {
+            "showX": 6,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700079362
+          },
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700032299
+          },
+          {
+            "showX": 5,
+            "showY": 3,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774699983522
+          },
+          {
+            "showX": 5,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699901434
+          },
+          {
+            "showX": 5,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699851045
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699808828
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699766882
+          },
+          {
+            "showX": 3,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699723492
+          },
+          {
+            "showX": 3,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699681807
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699635196
+          },
+          {
+            "showX": 2,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699591328
+          },
+          {
+            "showX": 2,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699546269
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 3,
+            "road": 4,
+            "stampTime": 1774699500830
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 1,
+            "road": 14,
+            "stampTime": 1774699331306
+          },
+          {
+            "showX": 0,
+            "showY": 2,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774699241289
+          },
+          {
+            "showX": 0,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699144752
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699102772
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 2306,
+        "currentBet": 131088.8791768161
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 7,
+        "gameCode": 0,
+        "tableID": 1016,
+        "tableName": "C16",
+        "gameShoe": 5789,
+        "gameRound": 43,
+        "shuffle": 0,
+        "maintenance": 0,
+        "dealerID": "Nira/Vietnam/1501152",
+        "dealerImage": "1501152-3.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Nira/Vietnam/1501152",
+        "deliverTime": 1774700879650,
+        "eventType": "GP_ONE_CARD_DRAWN",
+        "tableID": 1016,
+        "gameRound": 43,
+        "gameShoe": 5789,
+        "iTime": 24,
+        "roundStartTime": 1774700845720,
+        "shuffle": 0,
+        "timestamp": 1774700881720
+      },
+      "roadInfo": {
+        "repaintTime": 1774698926912,
+        "tableID": 1016,
+        "gameShoe": 5789,
+        "gameRound": 42,
+        "winCounts": [
+          18,
+          22,
+          2
+        ],
+        "goodRoadType": 0,
+        "goodRoadCount": 0,
+        "prevGoodRoadJson": [],
+        "currGoodRoadJson": [],
+        "bigRoads": [
+          {
+            "showX": 25,
+            "showY": 0,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774700837897
+          },
+          {
+            "showX": 24,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700790536
+          },
+          {
+            "showX": 23,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700740701
+          },
+          {
+            "showX": 22,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700692520
+          },
+          {
+            "showX": 22,
+            "showY": 0,
+            "count": 1,
+            "road": 12,
+            "stampTime": 1774700646862
+          },
+          {
+            "showX": 21,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700557166
+          },
+          {
+            "showX": 21,
+            "showY": 0,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774700507679
+          },
+          {
+            "showX": 20,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700460023
+          },
+          {
+            "showX": 19,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774700411770
+          },
+          {
+            "showX": 18,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700347547
+          },
+          {
+            "showX": 17,
+            "showY": 0,
+            "count": 0,
+            "road": 2,
+            "stampTime": 1774700309512
+          },
+          {
+            "showX": 16,
+            "showY": 5,
+            "count": 0,
+            "road": 10,
+            "stampTime": 1774700270969
+          },
+          {
+            "showX": 16,
+            "showY": 4,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700229057
+          },
+          {
+            "showX": 16,
+            "showY": 3,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700191224
+          },
+          {
+            "showX": 16,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700147060
+          },
+          {
+            "showX": 16,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774700102831
+          },
+          {
+            "showX": 16,
+            "showY": 0,
+            "count": 0,
+            "road": 9,
+            "stampTime": 1774700061302
+          },
+          {
+            "showX": 15,
+            "showY": 0,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774700019634
+          },
+          {
+            "showX": 14,
+            "showY": 2,
+            "count": 0,
+            "road": 11,
+            "stampTime": 1774699977401
+          },
+          {
+            "showX": 14,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699938994
+          },
+          {
+            "showX": 14,
+            "showY": 0,
+            "count": 0,
+            "road": 10,
+            "stampTime": 1774699893249
+          },
+          {
+            "showX": 13,
+            "showY": 1,
+            "count": 1,
+            "road": 4,
+            "stampTime": 1774699849042
+          },
+          {
+            "showX": 13,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699761381
+          },
+          {
+            "showX": 12,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699715870
+          },
+          {
+            "showX": 11,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699677793
+          },
+          {
+            "showX": 10,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699632156
+          },
+          {
+            "showX": 9,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699587794
+          },
+          {
+            "showX": 9,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699541505
+          },
+          {
+            "showX": 8,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699503681
+          },
+          {
+            "showX": 7,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699458781
+          },
+          {
+            "showX": 6,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699419149
+          },
+          {
+            "showX": 6,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699372920
+          },
+          {
+            "showX": 5,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699328185
+          },
+          {
+            "showX": 5,
+            "showY": 0,
+            "count": 0,
+            "road": 1,
+            "stampTime": 1774699286116
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699247884
+          },
+          {
+            "showX": 3,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699207146
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699159766
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699113563
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774699071266
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774699029484
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 1320,
+        "currentBet": 42927.4713014409
+      }
+    },
+    {
+      "tableInfo": {
+        "stampTime": 1774700880000,
+        "dealerDomain": 1,
+        "gameHall": 1,
+        "gameCode": 0,
+        "tableID": 9,
+        "tableName": "9",
+        "gameShoe": 30875,
+        "gameRound": 14,
+        "shuffle": 0,
+        "maintenance": 1,
+        "dealerID": "Isa/Argentina/1501709",
+        "dealerImage": "1501709-2.png",
+        "supportWeb": 1,
+        "newGame": 0
+      },
+      "dealerEvent": {
+        "dealerId": "Isa/Argentina/1501709",
+        "deliverTime": 1774623683474,
+        "eventType": "GP_WINNER",
+        "tableID": 9,
+        "gameRound": 14,
+        "gameShoe": 30875,
+        "iTime": 24,
+        "roundStartTime": 1774623647199,
+        "shuffle": 0,
+        "timestamp": 1774700881721
+      },
+      "roadInfo": {
+        "repaintTime": 1774623031721,
+        "tableID": 9,
+        "gameShoe": 30875,
+        "gameRound": 14,
+        "winCounts": [
+          8,
+          6,
+          0
+        ],
+        "goodRoadType": 1,
+        "goodRoadCount": 6,
+        "prevGoodRoadJson": [
+          "4_0",
+          "4_1",
+          "4_2",
+          "4_3",
+          "4_4"
+        ],
+        "currGoodRoadJson": [
+          "4_0",
+          "4_1",
+          "4_2",
+          "4_3",
+          "4_4",
+          "4_5"
+        ],
+        "bigRoads": [
+          {
+            "showX": 4,
+            "showY": 5,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774623683583
+          },
+          {
+            "showX": 4,
+            "showY": 4,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774623638956
+          },
+          {
+            "showX": 4,
+            "showY": 3,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774623591148
+          },
+          {
+            "showX": 4,
+            "showY": 2,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774623545502
+          },
+          {
+            "showX": 4,
+            "showY": 1,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774623500266
+          },
+          {
+            "showX": 4,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774623458582
+          },
+          {
+            "showX": 3,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774623411760
+          },
+          {
+            "showX": 2,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774623365548
+          },
+          {
+            "showX": 1,
+            "showY": 4,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774623320390
+          },
+          {
+            "showX": 1,
+            "showY": 3,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774623278498
+          },
+          {
+            "showX": 1,
+            "showY": 2,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774623233826
+          },
+          {
+            "showX": 1,
+            "showY": 1,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774623185225
+          },
+          {
+            "showX": 1,
+            "showY": 0,
+            "count": 0,
+            "road": 8,
+            "stampTime": 1774623137294
+          },
+          {
+            "showX": 0,
+            "showY": 0,
+            "count": 0,
+            "road": 0,
+            "stampTime": 1774623096095
+          }
+        ]
+      },
+      "betInfo": {
+        "betCount": 1,
+        "currentBet": 4032.240969034
+      }
+    }
+  ],
+  "balance": "0.12"
+}

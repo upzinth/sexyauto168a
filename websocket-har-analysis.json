@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-03-28T12:33:53.782Z",
+  "filesAnalyzed": 11,
+  "domains": [
+    "bpweb.gffend.com",
+    "bpcdf.tgmeq.com",
+    "sfcdf.vctrf.com",
+    "e99084eacd1a.tcuuxrn.com",
+    "web.analysiscloud.info"
+  ],
+  "websocketLibraries": [],
+  "apiEndpoints": [
+    "https://sfcdf.vctrf.com/player/query/getToken;jsessionid=7BA87AC296AA33010DFC8E10539FEB1C",
+    "https://sfcdf.vctrf.com/player/query/queryGameHallActiveBetLimit;jsessionid=7BA87AC296AA33010DFC8E10539FEB1C",
+    "https://sfcdf.vctrf.com/player/query/queryEnableFunctionForWebsite;jsessionid=7BA87AC296AA33010DFC8E10539FEB1C",
+    "https://sfcdf.vctrf.com/player/query/queryWebGameHallDatas;jsessionid=7BA87AC296AA33010DFC8E10539FEB1C",
+    "https://sfcdf.vctrf.com/player/query/queryGiftList;jsessionid=7BA87AC296AA33010DFC8E10539FEB1C",
+    "https://sfcdf.vctrf.com/player/query/queryNickname;jsessionid=7BA87AC296AA33010DFC8E10539FEB1C",
+    "https://sfcdf.vctrf.com/player/query/queryInitWebGameHall;jsessionid=7BA87AC296AA33010DFC8E10539FEB1C",
+    "https://sfcdf.vctrf.com/player/query/queryWebGameHallRoad;jsessionid=7BA87AC296AA33010DFC8E10539FEB1C",
+    "https://sfcdf.vctrf.com/player/query/queryWebGameHallInformation;jsessionid=7BA87AC296AA33010DFC8E10539FEB1C"
+  ],
+  "gameRelatedRequests": [],
+  "cardRelatedRequests": []
+}
